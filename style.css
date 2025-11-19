@@ -1,0 +1,841 @@
+@import url('https://fonts.googleapis.com/css2?family=Domine:wght@400..700&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap');
+
+:root{
+    /*DESIGN SYSTEM VARIABLES*/
+    /* Color Palette */
+    --bgColor: #f0f2f5;
+    --primaryColor: #c3eb78;
+    --onPrimaryColor: #ffffff;
+    --darkPrimaryColor: #1c5253;
+    --secondaryColor: #b6174b;
+    --onSecondaryColor: #e9e9e9;
+    --darkSecondaryColor: #140016;
+    --bodyTextColor: #575757;
+    --headingTextColor: #111111;
+    --primaryButtonColor: #306b34;
+    --onPrimaryButtonColor: #ededed;
+    --secondaryButtonColor: #3c34b7;
+    --onSecondaryButtonColor: #e0e0e0;
+    --borderColor: #8e8e8e;
+    --neutralColor: #ffffff;
+    --darkNeutralColor: #000000;
+    --surfaceColor: #ebeafa;
+    --accentColor: #ebe9e9;
+
+    /* Typography */
+    --textColor: #1e1e1e;
+    --fontFamily: "Domine", serif;
+    --secondaryFontFamily: "Manrope", sans-serif;
+    --fontSize-small: .875rem;
+    --fontSize-medium: 1rem;
+    --fontSize-large: 1.25rem;
+    --fontSize-xl: 1.5rem;
+    --fontSize-xxl: 2rem;
+    --fontSize-xxl: 4rem;
+    --fontSize-heading-small: 1.25rem;
+    --fontSize-heading-medium: 1.5rem;
+    --fontSize-heading-large: 2.125rem;
+    --fontSize-heading-xlarge:3rem;
+    --fontSize-xheading: 5rem;
+    --fontSize-xxheading: 6rem;
+    --lineHeight-medium: 1.5rem;
+    --lineHeight-big: 2rem;
+    --lineHeight-large: 2.5rem;
+    --lineHeight-xlarge: 2.75rem;
+    --lineHeight-xxlarge: 3rem;
+    --letterSpacing-small: -1px;
+    --letterSpacing-medium: -0.85px;
+    --letterSpacing-normal: -0.5px;
+    --letterSpacing-large: -0.25px;
+    --letterSpacing-xl: 0px;
+    --fontweight-thin: 100;
+    --fontWeight-extraLight: 200;
+    --fontWeight-light: 300;
+    --fontWeight-regular: 400;
+    --fontWeight-medium: 500;
+    --fontWeight-semiBold: 600;
+    --fontWeight-bold: 700;
+    --fontWeight-extraBold: 800;
+    --fontWeight-black: 900;
+
+    /* Spacing */
+    --space1: 0.25rem;
+    --space2: 0.5rem;
+    --space3: 1rem;
+    --space4: 1.5rem;
+    --space5: 2rem;
+    --space6: 4rem;
+    --space7: 6rem;
+    --space8: 8rem;
+    --space9: 10rem;
+    --space10: 12rem;
+    --space11: 14rem;
+    --space12: 16rem;
+    --space13: 18rem;
+    --space14: 20rem;
+    --space15: 24rem;
+    --space16: 30rem;
+    --space17: 36rem;
+    --space18: 28rem;
+
+    /* Radius */
+    --borderRadius-small: 0.25rem;
+    --borderRadius-medium: 0.5rem;
+    --borderRadius-large: 1rem;
+    --borderRadius-full: 9999px;
+
+    --letterSpacing-header-small: 0.15px;
+    --letterSpacing-heading-medium: 0;
+    --letterSpacing-heading-large: 0.25px;
+    --letterSpacinge-heading-xlarge: 0;
+    --letterSpacing-xheading: -0.5px;
+    --letterSpacing-xxheading: -1.5px;
+    --letterSpacing-fontSize: 0.25px;
+    --letterSpacing-fontSize-large: 0.5px;
+
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.main-container{
+    width: 100%;
+    height: 100vh;
+    padding: var(--space4) var(--space6);
+}
+
+.invoice-management-container{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    align-items: start;
+    column-gap: var(--space7);
+    margin-bottom: var(--space8);
+}
+
+.left-panel{
+    width: 12%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    row-gap: var(--space4);
+}
+
+.logo{
+    width: 100%;
+    height: 4vh;
+}
+
+.logo h1{
+    font-family: var(--fontFamily);
+    font-size: var(--fontSize-heading-large);
+    font-weight: var(--fontWeight-bold);
+    letter-spacing: var(--letterSpacing-header-small);
+    white-space: nowrap;
+}
+
+.sidebar-menus-container{
+    width: 100%;
+    height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: start;
+}
+
+.top-sidebar-menus, .bottom-sidebar-menus{
+    width: 12%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    row-gap: var(--space5);
+    
+}
+
+.side-bar-menus{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    align-items: center;
+    column-gap: var(--space4);
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+.side-bar-menu{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    align-items: center;
+    column-gap: var(--space4);
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+.side-bar-menus p, .outstanding-payment-text p, .overdue-payments-text p, .awaiting-confirmation-text p, .uncollectibles-text p, .new-invoice p, .invoice-details-container p, .invoice-details-0014 p,.send-reminder-container p, .timeline-summary-details p, .timeline-content-details p{
+    font-family: var(--secondaryFontFamily);
+    font-size: var(--fontSize-xl);
+    font-weight: var(--fontWeight-extraLight);
+    letter-spacing: var(--letterSpacing-xl);
+    white-space: nowrap;
+}
+
+.invoice-status p{
+    font-family: var(--secondaryFontFamily);
+    font-size: var(--fontSize-xl);
+    font-weight: var(--fontWeight-medium);
+    letter-spacing: var(--letterSpacing-xl);
+    white-space: nowrap;
+    color: var(--secondaryButtonColor);
+}
+
+.side-bar-menu p{
+    font-family: var(--secondaryFontFamily);
+    font-size: var(--fontSize-xl);
+    font-weight: var(--fontWeight-extraLight);
+    letter-spacing: var(--letterSpacing-xl);
+    color: var(--secondaryButtonColor);
+}
+
+.right-panel{
+    width: 88%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    row-gap: var(--space4);
+    border-left: solid 1px var(--borderColor);
+}
+
+.top-right{
+    width: 100%;
+    height: 4vh;
+    border-bottom: solid 1px var(--borderColor);
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: center;
+    column-gap: var(--space3);
+}
+
+.bottom-right-container{
+    width: 100%;
+    height: 96h;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    row-gap: var(--space5);
+    padding: 0 var(--space4);
+}
+
+.invoice-overview-container{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: start;
+}
+
+.outstanding-payment-container, .overdue-payments-container, .awaiting-confirmation-container, .uncollectibles-container{
+    width: fit-content;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    align-items: center;
+    column-gap: var(--space5);
+    padding: var(--space3) var(--space6);
+    border: solid 1px var(--borderColor);
+    border-radius: var(--borderRadius-large);
+}
+
+.outstanding-payment-text, .overdue-payments-text, .awaiting-confirmation-text, .uncollectibles-text{
+    width: fit-content;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    row-gap: var(--space2);
+}
+
+.outstanding-payment-text h2, .overdue-payments-text h2, .awaiting-confirmation-text h2, .uncollectibles-text h2{
+    font-family: var(--fontFamily);
+    font-size: var(--fontSize-heading-large);
+    font-weight: var(--fontWeight-semi-bold);
+    letter-spacing: var(--letterSpacing-header-small);
+    white-space: nowrap;
+}
+
+.invoice-summary-container{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    align-items: start;
+    column-gap: var(--space4);
+    padding: var(--space4);
+    background-color: var(--surfaceColor);
+    border-radius: var(--borderRadius-large);
+}
+
+.invoice-container{
+    width: 80%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    row-gap: var(--space5);
+    padding: var(--space6);
+    border-radius: var(--borderRadius-large);
+    background-color: var(--neutralColor);
+}
+
+.invoice-draft-new-invoice{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: solid 1px var(--borderColor);
+    padding-bottom: var(--space3);
+}
+
+.invoice-draft-new-invoice img{
+    cursor: pointer;
+}
+
+.invoices-draft{
+    width: fit-content;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    align-items: start;
+    column-gap: var(--space4);
+}
+
+.summary-container{
+    width: 20%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    row-gap: var(--space5);
+    padding: var(--space4);
+    border-radius: var(--borderRadius-large);
+    background-color: var(--neutralColor);
+}
+
+.invoice, .invoice-labels-container h2, .timeline-summary-details h2, .timeline-content-details h2{
+    font-family: var(--secondaryFontFamily);
+    font-size: var(--fontSize-xl);
+    font-weight: var(--fontWeight-bold);
+    letter-spacing: var(--letterSpacing-xl);
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+.draft{
+    font-family: var(--secondaryFontFamily);
+    font-size: var(--fontSize-xl);
+    font-weight: var(--fontWeight-extraLight);
+    letter-spacing: var(--letterSpacing-xl);
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+.invoice-titles-search-container{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.invoice-title-container{
+    width: fit-content;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    align-items: start;
+    column-gap: var(--space6);
+}
+
+.invoice-titles{
+    width: fit-content;
+    height: auto;
+}
+
+.invoice-titles p{
+    font-family: var(--secondaryFontFamily);
+    font-size: var(--fontSize-xl);
+    font-weight: var(--fontWeight-extraLight);
+    letter-spacing: var(--letterSpacing-xl);
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+.invoice-title p{
+    font-family: var(--secondaryFontFamily);
+    font-size: var(--fontSize-xl);
+    font-weight: var(--fontWeight-semi-bold);
+    letter-spacing: var(--letterSpacing-xl);
+    color: var(--secondaryButtonColor);
+    border-bottom: solid 1px var(--secondaryButtonColor);
+    padding-bottom: var(--space2);
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+.search-container{
+    width: fit-content;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    align-items: center;
+    column-gap: var(--space3);
+    padding: var(--space3) var(--space8) var(--space3) var(--space3);
+    border: solid 1px var(--borderColor);
+    border-radius: var(--borderRadius-large);
+    cursor: pointer;
+
+}
+
+.search-container p{
+    font-family: var(--secondaryFontFamily);
+    font-size: var(--fontSize-large);
+    font-weight: var(--fontWeight-semi-bold);
+    letter-spacing: var(--letterSpacing-xl);
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+.invoice-labels-details-container{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    row-gap: var(--space3);
+    overflow: hidden;
+}
+
+.invoice-labels-container{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    column-gap: var(--space1);
+    border-bottom: solid 1px var(--borderColor);
+    padding-bottom: var(--space2) var(--space3);
+    box-sizing: border-box;
+    flex-wrap: nowrap;
+}
+
+.invoice-details-container{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    column-gap: var(--space1);
+    border-bottom: solid 1px var(--borderColor);
+    padding-bottom: var(--space3);
+    cursor: pointer;
+}
+
+/* Maintain consistent column widths for headers and rows */
+.col-invoice-no {
+  flex: 0 0 9%;
+  text-align: center;
+}
+
+.col-date {
+  flex: 0 0 14%;
+  text-align: center;
+}
+
+.col-client {
+  flex: 0 0 14%;
+  text-align: center;
+}
+
+.col-amount {
+  flex: 0 0 12%;
+  text-align: center;
+}
+
+.col-due-date {
+  flex: 0 0 20%;
+  text-align: center;
+}
+
+.col-status {
+  flex: 0 0 20%;
+  text-align: center;
+}
+
+.col-status-awaiting {
+  color: blue;
+}
+
+.col-status-confirmation {
+  color: green;
+}
+
+.invoice-labels-container > *:nth-child(1),
+.invoice-details-container  > *:nth-child(1),
+.invoice-details-0014       > *:nth-child(1) {
+  flex: 0 0 16%;
+  text-align: center;
+}
+
+.invoice-labels-container > *:nth-child(2),
+.invoice-details-container  > *:nth-child(2),
+.invoice-details-0014       > *:nth-child(2) {
+  flex: 0 0 16%;
+  text-align: center;
+}
+
+.invoice-labels-container > *:nth-child(3),
+.invoice-details-container  > *:nth-child(3),
+.invoice-details-0014       > *:nth-child(3) {
+  flex: 0 0 16%;
+  text-align: center;
+}
+
+.invoice-labels-container > *:nth-child(4),
+.invoice-details-container  > *:nth-child(4),
+.invoice-details-0014       > *:nth-child(4) {
+  flex: 0 0 16%;
+  text-align: center;
+}
+
+.invoice-labels-container > *:nth-child(5),
+.invoice-details-container  > *:nth-child(5),
+.invoice-details-0014       > *:nth-child(5) {
+  flex: 0 0 16%;
+  text-align: center;
+}
+
+.invoice-labels-container > *:nth-child(6),
+.invoice-details-container  > *:nth-child(6),
+.invoice-details-0014       > *:nth-child(6) {
+  flex: 0 0 16%;
+  text-align: center;
+}
+
+/* Highlighted row (Invoice 0014) */
+.invoice-details-0014 {
+  background: var(--accentColor);
+  border-left: 4px solid var(--secondaryButtonColor);
+  border-radius: var(--borderRadius-medium);
+}
+
+/* Optional: hover for normal rows */
+.invoice-details-container:hover {
+  background: #f9f9f9;
+  transition: background 0.3s ease;
+}
+
+.invoice-details-container-0014{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    column-gap: var(--space8);
+    border-bottom: solid 1px var(--borderColor);
+    padding-bottom: var(--space3);
+    cursor: pointer;
+    margin-left: -4px;
+}
+
+.invoice-details-0014{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--accentColor);
+    padding: var(--space2) var(--space3);
+    border-radius: var(--borderRadius-large);
+}
+
+.awaiting-payment{
+    color: #cf9518;
+}
+
+.awaiting-confirmation{
+    color: var(--secondaryButtonColor);
+}
+
+.overdue{
+
+    color: #b6174b;
+}
+
+.invoices-display-container{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: start;
+    column-gap: var(--space8);
+}
+
+.invoices-display-container {
+    display: flex;
+    align-items: center;
+    font-family: var(--secondaryFontFamily);
+    font-size: var(--fontSize-xl);
+    font-weight: var(--fontWeight-extraLight);
+    letter-spacing: var(--letterSpacing-xl);
+    white-space: nowrap;
+}
+
+.per-page-select {
+    margin: 0 6px;
+    padding: var(--space2) var(--space3);
+    border: 1px solid #ccc;
+    border-radius: var(--borderRadius-large);
+    background-color: white;
+    cursor: pointer;
+    font-family: var(--secondaryFontFamily);
+    font-size: var(--fontSize-large);
+    font-weight: var(--fontWeight-extraLight);
+    letter-spacing: var(--letterSpacing-xl);
+}
+
+.page-number-container{
+    width: fit-content;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    align-items: start;
+    column-gap: var(--space4);
+}
+
+.current-page{
+    padding: var(--space2) var(--space3);
+    border: solid 1px var(--secondaryButtonColor);
+    border-radius: var(--borderRadius-large);
+    background-color: var(--surfaceColor);
+    cursor: pointer;
+}
+
+.next-page{
+    padding: var(--space2) var(--space3);
+    border: solid 1px var(--borderColor);
+    border-radius: var(--borderRadius-large);
+    background-color: transparent;
+    cursor: pointer;
+}
+
+.invoice-status{
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: start;
+    text-align: center;
+    border: solid 1px var(--secondaryButtonColor);
+    padding: var(--space3) var(--space7);
+    border-radius: var(--borderRadius-large);
+}
+
+.send-reminder-container{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+    row-gap: var(--space3);
+    background-color: var(--accentColor);
+    padding: var(--space3);
+    border-radius: var(--borderRadius-large);
+}
+
+.send-reminder{
+    width: fit-content;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    align-items: center;
+    column-gap: var(--space3);
+    background-color: var(--primaryButtonColor);
+    padding: var(--space3) var(--space6);
+    border-radius: var(--borderRadius-large);
+    cursor: pointer;
+}
+
+.send-reminder p{
+    font-family: var(--secondaryFontFamily);
+    font-size: var(--fontSize-xl);
+    font-weight: var(--fontWeight-extraLight);
+    letter-spacing: var(--letterSpacing-xl);
+    white-space: nowrap;
+    color: var(--neutralColor);
+}
+
+.timeline-container{
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: start;
+    text-align: start;
+    border: solid 1px var(--borderColor);
+    padding: var(--space3);
+    border-radius: var(--borderRadius-large);
+}
+
+:root {
+  --dot-size: 14px;
+  --ring-size: 6px;
+  --dot-center-x: 28px;
+}
+
+.timeline-container{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    row-gap: var(--space4);
+    justify-content: start;
+    text-align: start;
+    border: solid 1px var(--borderColor);
+    padding: var(--space3);
+    border-radius: var(--borderRadius-large);
+}
+
+.timeline-summary{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    align-items: start;
+    column-gap: var(--space4);
+    padding: var(--space3) var(--space4);
+    border-radius: var(--borderRadius-large);
+    background-color: var(--accentColor);
+}
+
+.timeline-summary-details {
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    row-gap: var(--space1);
+}
+
+.timeline-amount{
+    width: fit-content;
+    height: auto;
+}
+
+.timeline-amount h2{
+    font-family: var(--fontFamily);
+    font-size: var(--fontSize-heading-medium);
+    font-weight: var(--fontWeight-semi-bold);
+    letter-spacing: var(--letterSpacing-header-small);
+    white-space: nowrap;
+}
+
+.timeline-item-container{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    row-gap: var(--space3);
+}
+
+.timeline-item{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    align-items: flex-start;
+    column-gap: var(--space4);
+}
+
+.timeline-item-due{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    align-items: flex-start;
+    column-gap: var(--space4);
+}
+
+.timeline-content{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: start;
+    column-gap: var(--space4);
+}
+
+/* Dot style */
+.timeline-dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #fff;
+  border: 6px solid #2ecc71;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.06);
+  margin-top: 10px; /* slight adjustment */
+}
+
+.timeline-due-dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #fff;
+  border: 6px solid #e43434;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.06);
+  margin-top: 10px; /* slight adjustment */
+}
